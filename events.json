@@ -1,15 +1,25 @@
-{"events":[
-  {"id":"ano-novo-2027","from":"2027-01-01","to":"2027-01-03","sent":"2027-01-01T17:45:00-05:00",
-   "infiniteLives":true,"freeHints":true,"gift":{"hammer":2,"row":1,"bomb":1,"hints":5},
-   "message":{
-    "pt":{"title":"Feliz Ano Novo!","text":"Lorenzo e Lucas desejam um 2027 cheio de alegria. Aproveite o presente!"},
-    "en":{"title":"Happy New Year!","text":"Lorenzo and Lucas wish you a joyful 2027. Enjoy your gift!"},
-    "es":{"title":"¡Feliz Año Nuevo!","text":"Lorenzo y Lucas te desean un 2027 lleno de alegría. ¡Disfruta tu regalo!"}}}
- ],
- "mail":[
-  {"id":"teste-1","from":"2027-01-01","to":"2027-01-03","sent":"2027-01-01T17:46:00-05:00",
-   "message":{
-    "pt":{"title":"Mensagem de teste","text":"Se você está lendo isto, a caixa de mensagens funciona."},
-    "en":{"title":"Test message","text":"If you are reading this, the mailbox works."},
-    "es":{"title":"Mensaje de prueba","text":"Si estás leyendo esto, el buzón funciona."}}}
- ]}
+{
+ "events": [],
+ "mail": [
+  {
+   "id": "teste-1",
+   "from": "2027-01-01",
+   "to": "2027-01-03",
+   "sent": "2027-01-01T17:46:00-05:00",
+   "message": {
+    "pt": {
+     "title": "Mensagem de teste",
+     "text": "Se você está lendo isto, a caixa de mensagens funciona."
+    },
+    "en": {
+     "title": "Test message",
+     "text": "If you are reading this, the mailbox works."
+    },
+    "es": {
+     "title": "Mensaje de prueba",
+     "text": "Si estás leyendo esto, el buzón funciona."
+    }
+   }
+  }
+ ]
+}
